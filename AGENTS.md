@@ -2,17 +2,14 @@
 
 ## Git workflow
 
-Use the primary checkout on `main` unless the user explicitly asks otherwise.
-Do not create or switch branches or worktrees, including temporary ones,
-without explicit user approval. If the checkout is unexpectedly on another
-branch, report its actual name and preserve all edits before resolving it
-with the user.
+Use the primary `main` checkout. Check path, branch, HEAD, index and
+worktree before Git changes. Report an unexpected branch and preserve all
+edits. Branch or worktree creation and switching, commits and pushes require
+explicit approval. After Git operations, report the branch, remaining edits
+and synchronization with GitHub.
 
-Before changing Git state, check the checkout path, branch and uncommitted
-edits. Preserve existing edits. Commit and push only when the user explicitly
-requests those actions.
+## Cross-repository development
 
-After Git operations, report the actual branch name, whether uncommitted
-changes remain, and whether the branch is synchronized with GitHub. Do not
-use vague wording such as "your current branch" without naming it. Distinguish
-local commits from changes that have been pushed.
+For cross-repository development, read the local [Gfactory agent overview](../gfactory/docs/agent-overview.md)
+and the applicable `AGENTS.md` in each affected owner repository before editing
+that repository.
